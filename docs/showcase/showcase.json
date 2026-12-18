@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "kind": "image",
+      "src": "screenshot.jpg",
+      "width": 1920,
+      "height": 1080,
+      "title": "NoCubes Terrain",
+      "caption": "Smooth realistic terrain in Minecraft Bedrock."
+    }
+  ]
+}
