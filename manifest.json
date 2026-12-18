@@ -1,0 +1,14 @@
+{
+  "type": "preload-native",
+  "name": "NoCubes",
+  "author": "Naresh",
+  "description": "Smooth, NoCubes-style-terrain-for-Minecraft-Bedrock-(LeviLauncher).",
+  "version": "0.1.0",
+  "entry": "libNoCubesLite.so",
+  "icon": "icon.png",
+  "overwrite_files": [
+    "icon.png",
+    "resources/minecraft.ttf"
+  ],
+  "overwrite_folders": []
+}
