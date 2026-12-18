@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/bamdaniyanaresh-png/NoCubes"
+version = "0.1.0"
+
+[info]
+name = "NoCubes"
+description = "Proximity Voice Chat for Minecraft Bedrock on LeviLauncher. Connect with friends using room numbers and PIN protection."
+tags = ["utility", "multiplayer"]
+logo = "https://raw.githubusercontent.com/bamdaniyanaresh-png/Proximity-voice-chat-bedrock/v0.1.6/assets/pack_icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/NoCubes.mcmod"]
