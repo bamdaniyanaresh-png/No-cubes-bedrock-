@@ -3,7 +3,7 @@
   "name": "NoCubes",
   "author": "Naresh",
   "description": "Smooth, NoCubes-style-terrain-for-Minecraft-Bedrock-(LeviLauncher).",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "entry": "libNoCubesLite.so",
   "icon": "icon.png",
   "overwrite_files": [
