@@ -7,7 +7,7 @@ version = "0.1.0"
 name = "NoCubes"
 description = "Smooth, NoCubes-style terrain for Minecraft Bedrock (LeviLauncher)."
 tags = ["utility", "visual"]
-logo = "https://raw.githubusercontent.com/bamdaniyanaresh-png/No-cubes-bedrock-/refs/heads/main/icon.png"
+logo = "https://raw.githubusercontent.com/bamdaniyanaresh-png/No-cubes-bedrock-/v0.1.0/icon.png"
 
 [[variants.""]]
 side = "client"
