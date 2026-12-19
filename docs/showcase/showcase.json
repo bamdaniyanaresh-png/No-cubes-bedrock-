@@ -1,12 +1,6 @@
 {
   "items": [
-    {
-      "kind": "image",
-      "src": "screenshot.jpg",
-      "width": 1920,
-      "height": 1080,
-      "title": "NoCubes Terrain",
-      "caption": "Smooth realistic terrain in Minecraft Bedrock."
-    }
+    {"kind":"image","src":"Screenshot_20261217_100623.jpg","width":2344,"height":1080,"title":"NoCubes Terrain","caption":"Smooth terrain in Minecraft Bedrock."},
+    {"kind":"image","src":"Screenshot_20261216_205558.jpg","width":2344,"height":1080,"title":"Hills","caption":"Smoothed hills and cliffs."}
   ]
 }
