@@ -17,10 +17,11 @@ Features
 
 ## Screenshots
 
-![mod Preview]
-(docs/showcase/Screenshot_20261216_205558.jpg)
-(docs/showcase/Screenshot_20261216_205615.jpg)
-(docs/showcase/Screenshot_20261217_100623.jpg)
+![mod Preview](docs/showcase/Screenshot_20261216_205558.jpg)
+![screenshot](docs/showcase/Screenshot_20261216_205615.jpg)
+![screenshot](docs/showcase/Screenshot_20261217_100623.jpg)
+![screenshot](docs/showcase/Screenshot_20261217_100810.jpg)
+![screenshot](docs/showcase/Screenshot_20261217_100944.jpg)
 
 
 How It Works
