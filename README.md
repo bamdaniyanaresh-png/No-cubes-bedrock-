@@ -25,7 +25,7 @@ Features
 ![screenshot](docs/showcase/Screenshot_20261217_194718.jpg)
 
 
-How It Works
+## How It Works
 
 NoCubesLite uses a custom terrain-smoothing technique based on Surface Nets principles.
 
@@ -35,7 +35,7 @@ The smoothing calculations consider the surrounding blocks, helping neighbouring
 
 Corners touching blocks that should retain their original shape are kept in place, allowing natural terrain to meet buildings and structures cleanly.
 
-Mod Settings
+## Mod Settings
 
 NoCubesLite provides configurable smoothing options through the LeviLauncher mod menu.
 
