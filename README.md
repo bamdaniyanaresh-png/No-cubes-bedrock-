@@ -22,6 +22,7 @@ Features
 ![screenshot](docs/showcase/Screenshot_20261217_100623.jpg)
 ![screenshot](docs/showcase/Screenshot_20261217_100810.jpg)
 ![screenshot](docs/showcase/Screenshot_20261217_100944.jpg)
+![screenshot](docs/showcase/Screenshot_20261217_194718.jpg)
 
 
 How It Works
