@@ -15,6 +15,14 @@ Features
 - Original Textures: Preserves Minecraft's existing block textures, lighting and ambient occlusion.
 - Adjustable Settings: Control which terrain materials are smoothed and adjust smoothing strength.
 
+## Screenshots
+
+![mod Preview]
+(docs/showcase/Screenshot_20261216_205558.jpg)
+(docs/showcase/Screenshot_20261216_205615.jpg)
+(docs/showcase/Screenshot_20261217_100623.jpg)
+
+
 How It Works
 
 NoCubesLite uses a custom terrain-smoothing technique based on Surface Nets principles.
